@@ -76,14 +76,14 @@ SELECT
     1299.00,
     'MXN',
     2,
-    'in_stock',
+    'IN_STOCK',
     'https://upload.wikimedia.org/wikipedia/commons/3/3a/Brachypelma_hamorii_003.jpg',
     'https://example.com/demo/products/demo-beta-101',
     'Mexico',
     'CDMX',
     'Ciudad de México',
     now(),
-    'active'
+    'ACTIVE'
 FROM official_vendors v
 CROSS JOIN LATERAL (SELECT id FROM species WHERE scientific_name = 'Brachypelma hamorii' LIMIT 1) s
 WHERE v.slug = 'demo-nebula-arachnids'
@@ -108,14 +108,14 @@ SELECT
     890.00,
     'MXN',
     5,
-    'in_stock',
+    'IN_STOCK',
     'https://upload.wikimedia.org/wikipedia/commons/9/9f/Grammostola_pulchripes_L1610989.jpg',
     'https://example.com/demo/products/demo-beta-102',
     'Mexico',
     'CDMX',
     'Ciudad de México',
     now(),
-    'active'
+    'ACTIVE'
 FROM official_vendors v
 CROSS JOIN LATERAL (SELECT id FROM species WHERE scientific_name = 'Grammostola pulchripes' LIMIT 1) s
 WHERE v.slug = 'demo-nebula-arachnids'
@@ -140,14 +140,14 @@ SELECT
     1450.00,
     'MXN',
     1,
-    'in_stock',
+    'IN_STOCK',
     'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Chromatopelma_cyaneopubescens_L1060747.jpg/1024px-Chromatopelma_cyaneopubescens_L1060747.jpg',
     'https://example.com/demo/products/demo-beta-103',
     'Mexico',
     'Jalisco',
     'Guadalajara',
     now(),
-    'active'
+    'ACTIVE'
 FROM official_vendors v
 CROSS JOIN LATERAL (SELECT id FROM species WHERE scientific_name = 'Chromatopelma cyaneopubescens' LIMIT 1) s
 WHERE v.slug = 'demo-silkforge-collective'
@@ -172,14 +172,14 @@ SELECT
     1100.00,
     'MXN',
     0,
-    'out_of_stock',
+    'OUT_OF_STOCK',
     'https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Tliltocatl_vagans.jpg/1024px-Tliltocatl_vagans.jpg',
     'https://example.com/demo/products/demo-beta-104',
     'Mexico',
     'Jalisco',
     'Guadalajara',
     now(),
-    'active'
+    'ACTIVE'
 FROM official_vendors v
 CROSS JOIN LATERAL (SELECT id FROM species WHERE scientific_name = 'Tliltocatl vagans' LIMIT 1) s
 WHERE v.slug = 'demo-silkforge-collective'
@@ -204,14 +204,14 @@ SELECT
     350.00,
     'MXN',
     12,
-    'in_stock',
+    'IN_STOCK',
     'https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Avicularia_avicularia_001.jpg/1024px-Avicularia_avicularia_001.jpg',
     'https://example.com/demo/products/demo-beta-105',
     'Colombia',
     'Antioquia',
     'Medellín',
     now(),
-    'active'
+    'ACTIVE'
 FROM official_vendors v
 CROSS JOIN LATERAL (SELECT id FROM species WHERE scientific_name = 'Avicularia avicularia' LIMIT 1) s
 WHERE v.slug = 'demo-arbor-demo-line'
@@ -236,14 +236,14 @@ SELECT
     42.00,
     'USD',
     3,
-    'in_stock',
+    'IN_STOCK',
     'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Psalmopoeus_irminia_1170677.jpg/1024px-Psalmopoeus_irminia_1170677.jpg',
     'https://example.com/demo/products/demo-beta-106',
     'Mexico',
     'Nuevo León',
     'Monterrey',
     now(),
-    'active'
+    'ACTIVE'
 FROM official_vendors v
 CROSS JOIN LATERAL (SELECT id FROM species WHERE scientific_name = 'Psalmopoeus irminia' LIMIT 1) s
 WHERE v.slug = 'demo-lunar-spoods'
@@ -268,14 +268,14 @@ SELECT
     28.00,
     'USD',
     8,
-    'in_stock',
+    'IN_STOCK',
     'https://upload.wikimedia.org/wikipedia/commons/9/9f/Grammostola_pulchripes_L1610989.jpg',
     'https://example.com/demo/products/demo-beta-107',
     'Peru',
     'Cusco',
     'Cusco',
     now(),
-    'active'
+    'ACTIVE'
 FROM official_vendors v
 CROSS JOIN LATERAL (SELECT id FROM species WHERE scientific_name = 'Hapalopus sp. Colombia (grande)' LIMIT 1) s
 WHERE v.slug = 'demo-andean-arachno'

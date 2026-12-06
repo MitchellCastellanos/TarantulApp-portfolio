@@ -29,7 +29,7 @@
     "axios": "^1.6.7",
     "bootstrap": "^5.3.3",
     "cordova-plugin-purchase": "^13.15.4",
-    "docx": "^9.6.1",
+    "docx": "^9.16.2",
     "exceljs": "^4.4.0",
     "html5-qrcode": "^2.3.8",
     "i18next": "^23.10.0",

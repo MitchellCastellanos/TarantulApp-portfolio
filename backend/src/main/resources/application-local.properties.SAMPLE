@@ -66,3 +66,6 @@ spring.datasource.password=TU_PASSWORD_DOCKER
 # GOOGLE_PLAY_BILLING_MODE=real
 # GOOGLE_PLAY_SERVICE_ACCOUNT_JSON_PATH=C:/path/to/play-sa.json   # JSON de cuenta de servicio con acceso en Play Console
 # GOOGLE_PLAY_REJECT_TEST_PURCHASES_IN_PROD=false   # Opcional: permite compras de prueba en prod (license testers).
+
+# JWT (obligatorio, >= 32 caracteres). Genera uno con: openssl rand -base64 48
+app.jwt.secret=CAMBIA_ESTO_por_un_secreto_largo_y_aleatorio

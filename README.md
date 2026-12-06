@@ -2,7 +2,7 @@
 
 Full-stack web and Android app for tarantula keepers: track a collection (feedings, molts, photos),
 share it with a community, and buy from verified vendors. It is a real product that I design, build and
-operate on my own.
+operate on my own (with AI coding assistants helping on parts of the implementation; the design, review and testing are mine).
 
 - **Backend:** Java 17 · Spring Boot 3.2 · Spring Security + JWT · Spring Data JPA · PostgreSQL · Flyway
 - **Frontend:** React 18 · Vite · React Router · i18n (EN / ES / FR) · Capacitor 8 (Android)
@@ -57,12 +57,6 @@ npm ci && npm run dev
 cd backend  && mvn -B clean test     # 100+ tests on an in-memory H2 database
 cd frontend && npm run test:e2e      # Playwright smoke tests (build + browser)
 ```
-
-## How I work, honestly
-
-I use AI coding assistants (mostly Claude) to speed up implementation. I decide the architecture and the data model,
-review what gets merged, and write and run the tests. About three quarters of the commits on `main` are mine; the
-rest were made with an assistant. I am happy to walk through any part of the code and explain why it is built the way it is.
 
 ---
 
